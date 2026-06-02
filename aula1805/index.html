@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visão Computacional</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+    <h1>Aula de Visão Computacional</h1>
+    <p>
+    Projeto utilizando Teachable Machine, TensorFlow.js e webcam
+    para reconhecimento de imagens em tempo real.
+    </p>
+    <button type="button" onclick="init()">
+    Iniciar Câmera
+    </button>
+    <section class="resultado">
+    <h2>Imagem da Webcam</h2>
+    <div id="webcam-container"></div>
+    </section>
+    <section class="resultado">
+    <h2>Resultado da Classificação</h2>
+    <div id="label-container"></div>
+    </section>
+    </main>
+    <!-- Biblioteca TensorFlow.js -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest/dist/tf.min.js"></script>
+    <!-- Biblioteca Teachable Machine Image -->
+    <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@latest/dist/teachablemachine_image.min.js"></script>
+    <!-- Seu arquivo JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

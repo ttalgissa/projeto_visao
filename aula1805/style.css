@@ -1,0 +1,53 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #a1c1e0;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    background-color: #f0a3a3;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+h1 {
+    color: #0d0e0f;
+}
+p {
+    color: #000000;
+    font-size: 16px;
+}
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    margin: 20px 0;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #1d4ed8;
+}
+.resultado {
+    margin-top: 25px;
+}
+#webcam-container {
+    margin-top: 15px;
+}
+#label-container {
+    margin-top: 15px;
+    font-size: 18px;
+    font-weight: bold;
+}
+.classe-resultado {
+    background-color: #e5e7eb;
+    margin: 8px auto;
+    padding: 10px;
+    border-radius: 8px;
+    max-width: 300px;
+}
